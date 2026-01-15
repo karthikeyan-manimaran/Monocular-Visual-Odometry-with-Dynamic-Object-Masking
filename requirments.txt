@@ -1,0 +1,32 @@
+# Core numerical & vision
+numpy
+opencv-python
+pillow
+scipy
+
+# Deep learning
+torch>=2.0
+torchvision>=0.15
+timm
+
+# HuggingFace models (ZoeDepth)
+transformers
+accelerate
+huggingface-hub
+safetensors
+
+# Kornia + LoFTR
+kornia
+kornia-rs
+
+# Data & utilities
+pandas
+tqdm
+pyyaml
+
+# UI
+streamlit
+
+# Plotting (used in notebooks & analysis)
+matplotlib
+seaborn

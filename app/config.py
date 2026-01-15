@@ -1,0 +1,7 @@
+CONFIDENCE_THRESHOLD = 0.5
+LOFTR_CONFIDENCE = 0.9
+
+DEFAULT_FOCAL_SCALE = 1.0
+
+APP_TITLE = "Dynamic Object Aware Visual Odometry"
+PAGE_LAYOUT = "wide"
